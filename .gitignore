@@ -8,3 +8,5 @@ outputs/
 
 # Report exports (contain personal contact details; submitted directly, not committed)
 *.pdf
+Miniconda3-latest-MacOSX-arm64.sh
+*.zip
